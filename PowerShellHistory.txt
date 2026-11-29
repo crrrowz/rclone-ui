@@ -1,0 +1,4 @@
+& "D:\Program Files\Git\bin\bash.exe" build/build.sh
+npm install
+& "D:\Program Files\Git\bin\bash.exe" build/package.sh
+$env:Path += ";C:\Program Files (x86)\NSIS"; & "D:\Program Files\Git\bin\bash.exe" build/package.sh
